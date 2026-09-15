@@ -1,11 +1,29 @@
+# cloudy_for_android
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
+---------------------------------------------------------------------
 # 🌦️ Cloudy
 
-**Cloudy** - це динамічний Flutter-застосунок погоди для Android, який поєднує класичний 
-метеомоніторинг із візуально насиченим інтерфейсом, адаптивними фонами, прогнозами, картою, 
+**Cloudy** - це динамічний Flutter-застосунок погоди для Android, який поєднує класичний
+метеомоніторинг із візуально насиченим інтерфейсом, адаптивними фонами, прогнозами, картою,
 геолокацією, перекладом назв, а також вбудованим AI-асистентом.
 
-Проєкт створено як “живий” погодний інструмент: він не просто показує температуру, а підлаштовує 
-вигляд під час доби та погодні умови, дає короткі пояснення, показує 24-годинний і 5-денний 
+Проєкт створено як “живий” погодний інструмент: він не просто показує температуру, а підлаштовує
+вигляд під час доби та погодні умови, дає короткі пояснення, показує 24-годинний і 5-денний
 прогноз, інформує про якість повітря, підтримує ручний пошук міст і автоматичне визначення локації.
 
 ---
@@ -209,7 +227,7 @@ Cloudy побудований як реактивний погодний клі�
 - візуального стилю.
 
 ### Підбір погодної іконки
-У прогнозах враховується пріоритет погодних кодів, щоб при змішаній відповіді система показувала 
+У прогнозах враховується пріоритет погодних кодів, щоб при змішаній відповіді система показувала
 найбільш значущий стан, а не перший випадковий код.
 
 ---
@@ -361,3 +379,4 @@ Unauthorized copying, modification, distribution, publication, or use of any par
 ---
 
 Застосунок запакований в архів під назвою app-release.zip в репозиторії. 
+

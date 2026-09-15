@@ -1,9 +1,10 @@
-package ua.test.project.cloudy
+package com.weather.project.cloudy_for_android
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
 import android.content.Context
 import android.content.Intent
+import android.content.SharedPreferences
 import android.graphics.BitmapFactory
 import android.widget.RemoteViews
 import es.antonborri.home_widget.HomeWidgetProvider
@@ -14,7 +15,7 @@ class WeatherWidgetProvider : HomeWidgetProvider() {
         context: Context,
         appWidgetManager: AppWidgetManager,
         appWidgetIds: IntArray,
-        widgetData: android.content.SharedPreferences
+        widgetData: SharedPreferences
     ) {
         appWidgetIds.forEach { widgetId ->
             val views = RemoteViews(context.packageName, R.layout.weather_widget).apply {
